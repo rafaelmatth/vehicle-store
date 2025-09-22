@@ -1,6 +1,6 @@
 import axios from "axios";
 
-const API_URL = "http://localhost:3001"; // sua API Express
+const API_URL = "http://localhost:3001"; 
 
 // Login
 export const login = async (credentials) => {

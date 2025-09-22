@@ -17,7 +17,7 @@ export const AuthProvider = ({ children }) => {
       }
     } catch (error) {
       console.error("Erro ao fazer parse do usuário:", error);
-      localStorage.removeItem("user"); // limpa dado corrompido
+      localStorage.removeItem("user");
     }
   }, []);
 
@@ -36,7 +36,7 @@ export const AuthProvider = ({ children }) => {
   };
 
   return (
-    <AuthContext.Provider value={{ user, token, login, logout, isAuthenticated: !!user }}>
+    <AuthContext.Provider value={{ user, token, login, logout, isAuthenticated: !!token }}>
       {children}
     </AuthContext.Provider>
   );

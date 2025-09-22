@@ -21,7 +21,8 @@ function Login() {
     e.preventDefault();
     try {
       const { data } = await login(form);
-      loginContext(data); // salva no contexto
+      console.log("Login bem-sucedido:", data);
+      loginContext(data);
       navigate("/vehicles");
     } catch (err) {
       setError(err.response?.data?.error || "Credenciais inválidas");
@@ -53,7 +54,7 @@ function Login() {
             />
             <button type="submit" className="btnPrimary">Entrar</button>
           </form>
-                    <Link to="/register">Registrar</Link>
+          <Link to="/register"><p>Registrar</p></Link>
           {error && <p className="errorText">{error}</p>}
         </section>
       </div>

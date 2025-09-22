@@ -5,6 +5,7 @@ import VehicleCreate from "../pages/VehicleCreate";
 import Login from "../pages/Login";
 import Register from "../pages/Register";
 import Orders from "../pages/Orders";
+import Order from "../pages/Order";
 import { PrivateRoute } from "./PrivateRoute";
 
 function AppRoutes() {
@@ -18,6 +19,14 @@ function AppRoutes() {
           element={
             <PrivateRoute>
               <VehicleCreate />
+            </PrivateRoute>
+          }
+        />
+        <Route
+          path="/order"
+          element={
+            <PrivateRoute>
+              <Order />
             </PrivateRoute>
           }
         />
